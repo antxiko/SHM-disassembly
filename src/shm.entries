@@ -1,0 +1,72 @@
+# Puntos de entrada que el trazado NO puede deducir solo.
+0x4010   # INIT
+0x7141   # la interrupcion: 0x4030 deja F1 C3 (pop af / jp) en H.KEYI y 0x4036 la direccion
+
+!skip 0x4140 1     # color
+!skip 0x414A 2     # fila y columna
+!skip 0x4238 0z    # texto en letra grande
+!skip 0x424B 6z    # alto, tercios, posicion, color, primer caracter y texto en letra grande
+!skip 0x42D7 0z    # texto
+!skip 0x42E6 2z    # posicion y texto
+!skip 0x42F4 0z    # caracteres
+!skip 0x4305 2z    # posicion y caracteres
+0x73B7   # H.TIMI: 0x738D cuelga ahi el motor de sonido
+0x7708   # orden F1 de la pista (tabla 0x76EA)
+0x773D   # orden F2 de la pista (tabla 0x76EA)
+0x7868   # orden F3 de la pista (tabla 0x76EA)
+0x786D   # orden F4 de la pista (tabla 0x76EA)
+0x7872   # orden F5 de la pista (tabla 0x76EA)
+0x78AD   # orden F6 de la pista (tabla 0x76EA)
+0x78C9   # orden F7 de la pista (tabla 0x76EA)
+0x7877   # orden F8 de la pista (tabla 0x76EA)
+0x787C   # orden F9 de la pista (tabla 0x76EA)
+0x7881   # orden FA de la pista (tabla 0x76EA)
+0x7707   # orden FB de la pista (tabla 0x76EA)
+0x7886   # orden FC de la pista (tabla 0x76EA)
+0x78CB   # orden FD de la pista (tabla 0x76EA)
+
+# las rutinas de los 24 tipos de enemigo: 0x5BC6 salta a la primera palabra de cada entrada de 0x8108
+0x821C   # enemigo 1
+0x8274   # enemigo 2
+0x828D   # enemigo 3
+0x82A6   # enemigo 4
+0x82B7   # enemigo 5
+0x8494   # enemigo 6
+0x8225   # enemigo 7
+0x82C4   # enemigo 8
+0x8318   # enemigo 9
+0x84C0   # enemigo 10
+0x8332   # enemigo 11
+0x8353   # enemigo 12
+0x8362   # enemigo 13
+0x8388   # enemigo 14
+0x8389   # enemigo 15
+0x83B2   # enemigo 16
+0x8225   # enemigo 17
+0x83BF   # enemigo 18
+0x83E1   # enemigo 19
+0x84C0   # enemigo 20
+0x8494   # enemigo 21
+0x84CD   # enemigo 22
+0x8407   # enemigo 23
+0x84DA   # enemigo 24
+0x8416   # enemigo 25
+0x8448   # enemigo 26
+0x846E   # enemigo 27
+0x84F1   # enemigo 28
+0x84FE   # enemigo 29
+0x418C   # sin llamar
+0x4444   # sin llamar
+0x45AE   # sin llamar
+0x5E34   # sin llamar
+0x6FA6   # sin llamar
+0x6E91   # sin llamar
+0x719E   # sin llamar
+0x7369   # sin llamar
+0x739E   # sin llamar
+0x710B   # sin llamar
+0x7704   # sin llamar
+0x783D   # sin llamar: leer un byte por voz
+0x78D2   # sin llamar: la orden de tono suelto
+0x6A9A   # sin llamar
+0x6BD0   # `ret` suelto
